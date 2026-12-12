@@ -2,43 +2,382 @@
 <html lang="el">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Homyx — Το σπίτι σου. Μαζί.</title>
-  <meta name="description" content="Homyx: κοινές λίστες ψωνιών, σημειώσεις, δουλειές, έξοδα και προϋπολογισμός για όλο το νοικοκυριό.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Homyx — Το σπίτι σου. Μαζί. | GOULYNX</title>
+  <meta name="description" content="Homyx: κοινές λίστες ψωνιών, δουλειές με πόντους, πρόγραμμα γευμάτων, έξοδα, λογαριασμοί και κοινόχρηστα αρχεία για όλο το νοικοκυριό. Για Android και Windows.">
+  <meta name="theme-color" content="#07120e">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="apple-touch-icon" href="img/icon-512.png">
+  <meta property="og:title" content="Homyx — Το σπίτι σου. Μαζί.">
+  <meta property="og:description" content="Η εφαρμογή για οικογένειες, ζευγάρια και συγκάτοικους. Android και Windows.">
+  <meta property="og:image" content="https://goulynx.github.io/homyx-site/img/og.jpg">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://goulynx.github.io/homyx-site/">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="modulepreload" href="vendor/three.module.min.js">
+  <meta property="og:url" content="https://goulynx.github.io/homyx-site/">
+  <meta property="og:site_name" content="Homyx">
+  <meta property="og:locale" content="el_GR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css?v=11">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Homyx","operatingSystem":"Android, Windows","applicationCategory":"LifestyleApplication","publisher":{"@type":"Organization","name":"GOULYNX Software Studio","url":"https://goulynx.vercel.app/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
 </head>
-<body>
-  <header>
-    <a class="brand" href="./"><img src="icon.svg" width="32" height="32" alt="">Homyx</a>
-    <nav><a href="privacy.html">Απόρρητο</a><a href="#en">English</a></nav>
-  </header>
-  <main>
-    <section class="hero">
-      <h1>Το σπίτι σου. Μαζί.</h1>
-      <p>Το Homyx οργανώνει το νοικοκυριό για οικογένειες, ζευγάρια και συγκάτοικους: κοινές λίστες ψωνιών, σημειώσεις, δουλειές, έξοδα και προϋπολογισμός. Για Android και Windows.</p>
-    </section>
-    <div class="grid">
-      <div class="card"><h3>Κοινές λίστες ψωνιών</h3><p>Ενημερώνονται ζωντανά σε όλες τις συσκευές. Με το «Πάω για ψώνια» ειδοποιούνται όλοι.</p></div>
-      <div class="card"><h3>Δουλειές σπιτιού</h3><p>Ανάθεση, ημερομηνία και επανάληψη. Ημερολόγιο ανά ημέρα.</p></div>
-      <div class="card"><h3>Έξοδα και προϋπολογισμός</h3><p>Κατηγορίες, όρια με ειδοποίηση στο 80% και 100%, μηνιαία αναφορά.</p></div>
-      <div class="card"><h3>Λογαριασμοί</h3><p>Ρεύμα, νερό, ενοίκιο: υπενθύμιση πριν τη λήξη και αυτόματη καταχώρηση.</p></div>
-    </div>
-    <div class="note">Τα δεδομένα αποθηκεύονται στην Ευρωπαϊκή Ένωση (Φρανκφούρτη). Χωρίς διαφημίσεις και χωρίς tracking. Διαβάστε την <a href="privacy.html">Πολιτική Απορρήτου</a>.</div>
+<body data-title-el="Homyx — Το σπίτι σου. Μαζί. | GOULYNX" data-title-en="Homyx — Your home. Together. | GOULYNX">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></symbol>
+    <symbol id="i-tasks" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 2 2 4-4M3 7l2 2 4-4M13 6h8M13 12h8M13 18h8"/></symbol>
+    <symbol id="i-food" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol>
+    <symbol id="i-receipt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8M12 17.5v-11"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4M2 6h4M2 10h4M2 14h4M2 18h4"/><path d="M21.38 5.63a1 1 0 1 0-3-3l-5.02 5a2 2 0 0 0-.5.86l-.84 2.87a.5.5 0 0 0 .62.62l2.87-.84a2 2 0 0 0 .86-.5z"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1a1.6 1.6 0 0 1 1.7-1.7h2c3 0 5.5-2.5 5.5-5.6C22 6 17.5 2 12 2z"/><circle cx="7.5" cy="10.5" r="1"/><circle cx="12" cy="7" r="1"/><circle cx="16.5" cy="10.5" r="1"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-win" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.6 10.4 4.6v7H3zM11.4 4.45 21 3v8.6h-9.6zM3 12.5h7.4v7L3 18.4zM11.4 12.5H21V21l-9.6-1.4z"/></symbol>
+    <symbol id="i-android" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.22A11.4 11.4 0 0 0 12 8.08c-1.74 0-3.4.38-4.92 1.06L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></symbol>
+  </defs>
+</svg>
 
-    <hr id="en">
-    <section class="hero" lang="en">
-      <h1>Your home. Together.</h1>
-      <p>Homyx keeps the household organised for families, couples and roommates: shared shopping lists, notes, chores, expenses and budgets. For Android and Windows.</p>
-    </section>
-    <div class="grid" lang="en">
-      <div class="card"><h3>Shared shopping lists</h3><p>Synced live across every device. "Going shopping" notifies everyone.</p></div>
-      <div class="card"><h3>Chores</h3><p>Assignees, due dates and repeats, with a day-by-day calendar.</p></div>
-      <div class="card"><h3>Expenses and budgets</h3><p>Categories, limits with alerts at 80% and 100%, monthly report.</p></div>
-      <div class="card"><h3>Bills</h3><p>Electricity, water, rent: reminders before the due date and automatic recording.</p></div>
+<div class="progress" data-progress aria-hidden="true"></div>
+<a class="skip" href="#main"><span data-l="el">Μετάβαση στο περιεχόμενο</span><span data-l="en">Skip to content</span></a>
+
+<header class="site-head" data-head>
+  <div class="wrap head-in">
+    <a class="brand" href="./"><img src="icon.svg" alt=""><span>Homyx<small>BY GOULYNX</small></span></a>
+    <nav class="nav" data-nav>
+      <a href="#features"><span data-l="el">Λειτουργίες</span><span data-l="en">Features</span></a>
+      <a href="#showcase"><span data-l="el">Εφαρμογή</span><span data-l="en">The app</span></a>
+      <a href="#how"><span data-l="el">Πώς δουλεύει</span><span data-l="en">How it works</span></a>
+      <a href="#privacy"><span data-l="el">Ασφάλεια</span><span data-l="en">Security</span></a>
+      <a href="#pricing"><span data-l="el">Τιμές</span><span data-l="en">Pricing</span></a>
+      <a href="support.html"><span data-l="el">Υποστήριξη</span><span data-l="en">Support</span></a>
+    </nav>
+    <button class="lang" data-lang-toggle aria-label="Language / Γλώσσα"><span data-l="el">EN</span><span data-l="en">ΕΛ</span></button>
+    <a class="btn btn-gold btn-sm" href="#download"><span data-l="el">Λήψη</span><span data-l="en">Download</span></a>
+    <button class="menu-btn" data-menu aria-label="Menu" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" data-hero3d>
+    <img class="hero-fallback" src="icon.svg" alt="">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <div class="eyebrow">GOULYNX / HOMYX</div>
+        <h1><span data-l="el">Το σπίτι σου.<br><em>Μαζί.</em></span><span data-l="en">Your home.<br><em>Together.</em></span></h1>
+        <p class="lead">
+          <span data-l="el">Ψώνια, δουλειές, γεύματα, έξοδα, λογαριασμοί και αρχεία, σε μία εφαρμογή που μοιράζεται όλο το σπίτι. Για οικογένειες, ζευγάρια και συγκάτοικους.</span>
+          <span data-l="en">Shopping, chores, meals, spending, bills and files, in one app the whole home shares. For families, couples and roommates.</span>
+        </p>
+        <div class="cta">
+          <a class="btn btn-gold" href="#download"><span data-l="el">Κατέβασε το Homyx</span><span data-l="en">Get Homyx</span><svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="#showcase"><span data-l="el">Δες την εφαρμογή</span><span data-l="en">See the app</span></a>
+        </div>
+        <div class="hero-meta">
+          <span><svg><use href="#i-win"/></svg>Windows 10/11</span>
+          <span><svg><use href="#i-android"/></svg>Android 7+</span>
+          <span><svg><use href="#i-globe"/></svg><span data-l="el">Δεδομένα στην ΕΕ</span><span data-l="en">Data in the EU</span></span>
+          <span><svg><use href="#i-shield"/></svg><span data-l="el">Χωρίς διαφημίσεις</span><span data-l="en">No ads</span></span>
+        </div>
+      </div>
     </div>
-    <div class="note" lang="en">Data is stored in the European Union (Frankfurt). No ads, no tracking. Read the <a href="privacy.html#en">Privacy Policy</a>.</div>
-  </main>
-  <footer>© 2026 GOULYNX Software Studio · <a href="privacy.html">Πολιτική Απορρήτου / Privacy Policy</a> · <a href="mailto:business.sgml.dev@gmail.com">business.sgml.dev@gmail.com</a></footer>
+    <div class="scroll-hint" aria-hidden="true"></div>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker-track" data-ticker>
+    <span data-l="el">Κοινές λίστες</span><span data-l="el">Δουλειές με πόντους</span><span data-l="el">Πρόγραμμα γευμάτων</span><span data-l="el">Ντουλάπι & λήξεις</span><span data-l="el">Προϋπολογισμός</span><span data-l="el">Λογαριασμοί</span><span data-l="el">Κοινόχρηστα αρχεία</span><span data-l="el">Ημερολόγιο</span>
+    <span data-l="en">Shared lists</span><span data-l="en">Chores with points</span><span data-l="en">Meal planner</span><span data-l="en">Pantry & expiry</span><span data-l="en">Budgets</span><span data-l="en">Bills</span><span data-l="en">Shared files</span><span data-l="en">Calendar</span>
+  </div></div>
+
+  <!-- FEATURES -->
+  <section class="sec" id="features">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow"><span class="num">01</span>/ <span data-l="el">ΛΕΙΤΟΥΡΓΙΕΣ</span><span data-l="en">FEATURES</span></div>
+        <h2><span data-l="el">Όλο το νοικοκυριό, <em>σε μία οθόνη.</em></span><span data-l="en">The whole household, <em>on one screen.</em></span></h2>
+        <p class="sub"><span data-l="el">Ό,τι αλλάζει ένα μέλος, το βλέπουν όλοι αμέσως, σε κάθε συσκευή.</span><span data-l="en">Whatever one member changes, everyone sees instantly, on every device.</span></p>
+      </div>
+      <div class="features">
+        <article class="feat big dark reveal" data-tilt>
+          <div class="glare"></div>
+          <div class="ico i-glass"><svg><use href="#i-cart"/></svg></div>
+          <h3><span data-l="el">Ζωντανές λίστες ψωνιών</span><span data-l="en">Live shopping lists</span></h3>
+          <p><span data-l="el">Πατάς «Πάω για ψώνια» και ειδοποιούνται όλοι να προσθέσουν ό,τι λείπει. Τα προϊόντα μπαίνουν μόνα τους ανά διάδρομο σούπερ μάρκετ και, όταν τελειώσεις, το ποσό γίνεται έξοδο.</span><span data-l="en">Tap “Going shopping” and everyone is told to add what's missing. Items sort themselves by supermarket aisle, and when you finish, the total becomes an expense.</span></p>
+          <div class="art mini-list" data-mini title="">
+            <div class="ok"><i></i><span data-l="el">Ντομάτες</span><span data-l="en">Tomatoes</span><b data-l="el">Μανάβικο</b><b data-l="en">Produce</b></div>
+            <div><i></i><span data-l="el">Γάλα 2 L</span><span data-l="en">Milk 2 L</span><b data-l="el">Γαλακτοκομικά</b><b data-l="en">Dairy</b></div>
+            <div><i></i><span data-l="el">Απορρυπαντικό</span><span data-l="en">Detergent</span><b data-l="el">Καθαριστικά</b><b data-l="en">Cleaning</b></div>
+          </div>
+        </article>
+        <article class="feat reveal d1" data-tilt>
+          <div class="glare"></div>
+          <div class="ico i-amber"><svg><use href="#i-tasks"/></svg></div>
+          <h3><span data-l="el">Δουλειές με πόντους</span><span data-l="en">Chores with points</span></h3>
+          <p><span data-l="el">Ανάθεση, επανάληψη, ημερολόγιο και κατάταξη 30 ημερών. Τα παιδιά μαζεύουν πόντους και το σπίτι μένει καθαρό.</span><span data-l="en">Assign, repeat, schedule and a 30-day leaderboard. Kids earn points, the home stays tidy.</span></p>
+          <ul><li>🏆 <span data-l="el">Κατάταξη</span><span data-l="en">Leaderboard</span></li><li>🔁 <span data-l="el">Επανάληψη</span><span data-l="en">Repeats</span></li></ul>
+        </article>
+        <article class="feat terra reveal" data-tilt>
+          <div class="glare"></div>
+          <div class="ico i-glass"><svg><use href="#i-food"/></svg></div>
+          <h3><span data-l="el">Κουζίνα</span><span data-l="en">Kitchen</span></h3>
+          <p><span data-l="el">Εβδομαδιαίο πρόγραμμα γευμάτων. Τα υλικά πάνε στη λίστα με ένα πάτημα. Ντουλάπι και ψυγείο με ημερομηνίες λήξης.</span><span data-l="en">Weekly meal plan. Ingredients go to the list in one tap. Pantry and fridge with expiry dates.</span></p>
+          <ul><li>🍝 <span data-l="el">Γεύματα</span><span data-l="en">Meals</span></li><li>🧊 <span data-l="el">Λήξεις</span><span data-l="en">Expiry</span></li></ul>
+        </article>
+        <article class="feat reveal d1" data-tilt>
+          <div class="glare"></div>
+          <div class="ico i-green"><svg><use href="#i-wallet"/></svg></div>
+          <h3><span data-l="el">Έξοδα & προϋπολογισμός</span><span data-l="en">Spending & budgets</span></h3>
+          <p><span data-l="el">Κατηγορίες, όρια με ειδοποίηση στο 80% και 100% και μηνιαία ανάλυση ανά μέλος και κατηγορία.</span><span data-l="en">Categories, limits with alerts at 80% and 100%, and a monthly breakdown by member and category.</span></p>
+        </article>
+        <article class="feat reveal d2" data-tilt>
+          <div class="glare"></div>
+          <div class="ico i-rose"><svg><use href="#i-receipt"/></svg></div>
+          <h3><span data-l="el">Λογαριασμοί</span><span data-l="en">Bills</span></h3>
+          <p><span data-l="el">Ρεύμα, νερό, ενοίκιο, συνδρομές. Υπενθύμιση πριν τη λήξη και αυτόματη καταχώρηση.</span><span data-l="en">Power, water, rent, subscriptions. Reminders before they're due and automatic recording.</span></p>
+        </article>
+        <article class="feat reveal" data-tilt>
+          <div class="glare"></div>
+          <div class="ico i-violet"><svg><use href="#i-folder"/></svg></div>
+          <h3><span data-l="el">Κοινόχρηστα αρχεία</span><span data-l="en">Shared files</span></h3>
+          <p><span data-l="el">Φωτογραφίες, συμβόλαια, εγγυήσεις και σχολικά, σε φακέλους, διαθέσιμα σε όλες τις συσκευές του σπιτιού.</span><span data-l="en">Photos, contracts, warranties and school papers, in folders, on every device in the home.</span></p>
+        </article>
+        <article class="feat reveal d1" data-tilt>
+          <div class="glare"></div>
+          <div class="ico i-blue"><svg><use href="#i-note"/></svg></div>
+          <h3><span data-l="el">Σημειώσεις & ημερολόγιο</span><span data-l="en">Notes & calendar</span></h3>
+          <p><span data-l="el">Καρφιτσωμένες σημειώσεις, κάποιες μόνο για ενήλικες, και ημερολόγιο με δουλειές και λογαριασμούς.</span><span data-l="en">Pinned notes, some adults-only, and a calendar with chores and bills.</span></p>
+        </article>
+        <article class="feat reveal d2" data-tilt>
+          <div class="glare"></div>
+          <div class="ico i-terra"><svg><use href="#i-palette"/></svg></div>
+          <h3><span data-l="el">Δικό σου, όπως το θες</span><span data-l="en">Yours, your way</span></h3>
+          <p><span data-l="el">6 χρώματα, σκοτεινό θέμα, μέγεθος γραμμάτων, widgets αρχικής με τη σειρά που θες και αναζήτηση παντού με Ctrl+K.</span><span data-l="en">6 colours, dark theme, text size, home widgets in your order and search everywhere with Ctrl+K.</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE -->
+  <section class="sec sec-dark" id="showcase">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <div class="eyebrow"><span class="num">02</span>/ <span data-l="el">Η ΕΦΑΡΜΟΓΗ</span><span data-l="en">THE APP</span></div>
+        <h2><span data-l="el">Σχεδιασμένο για <em>κάθε μέρα.</em></span><span data-l="en">Designed for <em>every day.</em></span></h2>
+        <p class="sub"><span data-l="el">Στο κινητό με κάτω μπάρα και μεγάλα κουμπιά, στα Windows με πλαϊνό μενού και συντομεύσεις.</span><span data-l="en">On your phone with a bottom bar and big targets, on Windows with a sidebar and shortcuts.</span></p>
+      </div>
+      <div class="stage" data-stage>
+        <div class="stage-glow"></div>
+        <div class="phones" data-phones>
+          <div class="phone p1"><img src="img/phone-files.webp" alt="Homyx: κοινόχρηστα αρχεία" loading="lazy"></div>
+          <div class="phone p2"><img src="img/phone-lists.webp" alt="Homyx: λίστα αγορών" loading="lazy"></div>
+          <div class="phone p3"><img src="img/phone-home.webp" alt="Homyx: αρχική οθόνη" loading="lazy"></div>
+          <div class="phone p4"><img src="img/phone-kitchen.webp" alt="Homyx: κουζίνα" loading="lazy"></div>
+          <div class="phone p5"><img src="img/phone-tasks.webp" alt="Homyx: δουλειές σε σκοτεινό θέμα" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="tabs-3d" role="tablist" data-phone-tabs>
+        <button class="on" data-show="phone-home"><span data-l="el">Αρχική</span><span data-l="en">Home</span></button>
+        <button data-show="phone-lists"><span data-l="el">Ψώνια</span><span data-l="en">Shopping</span></button>
+        <button data-show="phone-kitchen"><span data-l="el">Κουζίνα</span><span data-l="en">Kitchen</span></button>
+        <button data-show="phone-files"><span data-l="el">Αρχεία</span><span data-l="en">Files</span></button>
+        <button data-show="phone-tasks"><span data-l="el">Δουλειές</span><span data-l="en">Chores</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Homyx">
+    <div class="wrap stats-in">
+      <div class="reveal"><b data-count="10" data-suffix="+">0</b><span><span data-l="el">ενότητες σε μία εφαρμογή</span><span data-l="en">sections in one app</span></span></div>
+      <div class="reveal d1"><b data-count="13">0</b><span><span data-l="el">κατηγορίες ραφιών, αυτόματα</span><span data-l="en">aisle groups, sorted for you</span></span></div>
+      <div class="reveal d2"><b data-count="6">0</b><span><span data-l="el">χρώματα και σκοτεινό θέμα</span><span data-l="en">colours plus dark theme</span></span></div>
+      <div class="reveal d3"><b data-count="0">0</b><span><span data-l="el">διαφημίσεις, για πάντα</span><span data-l="en">ads, ever</span></span></div>
+    </div>
+  </section>
+
+  <section class="sec" id="desktop">
+    <div class="wrap split">
+      <div class="reveal">
+        <div class="eyebrow"><span class="num">03</span>/ WINDOWS</div>
+        <h2><span data-l="el">Στον υπολογιστή, <em>με όλη την άνεση.</em></span><span data-l="en">On your PC, <em>with room to breathe.</em></span></h2>
+        <p class="sub"><span data-l="el">Η ίδια εφαρμογή, σχεδιασμένη για μεγάλη οθόνη.</span><span data-l="en">The same app, designed for a big screen.</span></p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg><span data-l="el">Πλαϊνό μενού που μαζεύεται, συντομεύσεις Ctrl 1–9, Ctrl N, Ctrl K</span><span data-l="en">Collapsible sidebar, Ctrl 1–9, Ctrl N and Ctrl K shortcuts</span></li>
+          <li><svg><use href="#i-check"/></svg><span data-l="el">Ειδοποιήσεις Windows όταν κάποιος πάει για ψώνια ή σου αναθέσει δουλειά</span><span data-l="en">Windows notifications when someone goes shopping or assigns you a chore</span></li>
+          <li><svg><use href="#i-check"/></svg><span data-l="el">Σύρε αρχεία από τον υπολογιστή για να τα μοιραστείς με το σπίτι</span><span data-l="en">Drag files from your PC to share them with the home</span></li>
+          <li><svg><use href="#i-check"/></svg><span data-l="el">Σύνδεση με Google ή με email</span><span data-l="en">Sign in with Google or email</span></li>
+        </ul>
+      </div>
+      <div class="window-stage reveal d1">
+        <div class="window" data-window>
+          <div class="window-bar"><i></i><i></i><i></i><span>Homyx</span></div>
+          <img src="img/desktop-home.webp" alt="Homyx στα Windows" loading="lazy" data-win-img>
+        </div>
+        <div class="tabs-3d light" data-win-tabs>
+          <button class="on" data-src="img/desktop-home.webp"><span data-l="el">Αρχική</span><span data-l="en">Home</span></button>
+          <button data-src="img/desktop-kitchen.webp"><span data-l="el">Κουζίνα</span><span data-l="en">Kitchen</span></button>
+          <button data-src="img/desktop-dark.webp"><span data-l="el">Σκοτεινό θέμα</span><span data-l="en">Dark theme</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="sec sec-dark" id="how">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow"><span class="num">04</span>/ <span data-l="el">ΠΩΣ ΔΟΥΛΕΥΕΙ</span><span data-l="en">HOW IT WORKS</span></div>
+        <h2><span data-l="el">Τρία βήματα. <em>Ένα σπίτι.</em></span><span data-l="en">Three steps. <em>One home.</em></span></h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><h3><span data-l="el">Φτιάξε το σπίτι σου</span><span data-l="en">Create your home</span></h3><p><span data-l="el">Δώσε ένα όνομα, π.χ. «Το σπίτι μας». Παίρνεις αμέσως λίστα, κατηγορίες και προϋπολογισμό.</span><span data-l="en">Give it a name, like “Our home”. You instantly get a list, categories and a budget.</span></p></div>
+        <div class="step reveal d1"><h3><span data-l="el">Κάλεσε τα μέλη</span><span data-l="en">Invite members</span></h3><p><span data-l="el">Στείλε έναν κωδικό όπως <code>K7QM4XPA</code> ή έναν σύνδεσμο. Διάλεξε ρόλο: διαχειριστής, μέλος ή παιδί.</span><span data-l="en">Send a code like <code>K7QM4XPA</code> or a link. Pick a role: admin, member or child.</span></p></div>
+        <div class="step reveal d2"><h3><span data-l="el">Οργανωθείτε μαζί</span><span data-l="en">Organise together</span></h3><p><span data-l="el">Όλα συγχρονίζονται ζωντανά. Οι αυτοματισμοί θυμούνται για εσάς λογαριασμούς, λήξεις και επαναλήψεις.</span><span data-l="en">Everything syncs live. Automations remember bills, expiry dates and repeats for you.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow"><span class="num">05</span>/ <span data-l="el">ΡΟΛΟΙ</span><span data-l="en">ROLES</span></div>
+        <h2><span data-l="el">Ο καθένας βλέπει <em>ό,τι πρέπει.</em></span><span data-l="en">Everyone sees <em>what they should.</em></span></h2>
+      </div>
+      <div class="roles">
+        <div class="role reveal"><b><i style="background:#164c3b">★</i><span data-l="el">Ιδιοκτήτης</span><span data-l="en">Owner</span></b><p><span data-l="el">Δημιουργεί το σπίτι και έχει τον πλήρη έλεγχο.</span><span data-l="en">Creates the home and has full control.</span></p></div>
+        <div class="role reveal d1"><b><i style="background:#2f5f8a">A</i><span data-l="el">Διαχειριστής</span><span data-l="en">Admin</span></b><p><span data-l="el">Καλεί μέλη και ρυθμίζει προϋπολογισμούς και λογαριασμούς.</span><span data-l="en">Invites members, manages budgets and bills.</span></p></div>
+        <div class="role reveal d2"><b><i style="background:#b9532c">M</i><span data-l="el">Μέλος</span><span data-l="en">Member</span></b><p><span data-l="el">Ψώνια, δουλειές, έξοδα, σημειώσεις και αρχεία.</span><span data-l="en">Shopping, chores, spending, notes and files.</span></p></div>
+        <div class="role reveal d3"><b><i style="background:#a7741a">K</i><span data-l="el">Παιδί</span><span data-l="en">Child</span></b><p><span data-l="el">Δουλειές και λίστες, χωρίς οικονομικά και χωρίς σημειώσεις «μόνο για ενήλικες».</span><span data-l="en">Chores and lists, without money or adults-only notes.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVACY -->
+  <section class="sec" id="privacy" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow"><span class="num">06</span>/ <span data-l="el">ΑΣΦΑΛΕΙΑ & ΑΠΟΡΡΗΤΟ</span><span data-l="en">SECURITY & PRIVACY</span></div>
+        <h2><span data-l="el">Τα δεδομένα του σπιτιού <em>μένουν στο σπίτι.</em></span><span data-l="en">Your home's data <em>stays at home.</em></span></h2>
+      </div>
+      <div class="trust">
+        <div class="reveal"><svg><use href="#i-globe"/></svg><h3><span data-l="el">Αποθήκευση στην ΕΕ</span><span data-l="en">Stored in the EU</span></h3><p><span data-l="el">Οι διακομιστές βρίσκονται στη Φρανκφούρτη και λειτουργούν με κανόνες GDPR.</span><span data-l="en">Servers in Frankfurt, operated under GDPR rules.</span></p></div>
+        <div class="reveal d1"><svg><use href="#i-lock"/></svg><h3><span data-l="el">Πρόσβαση μόνο στα μέλη</span><span data-l="en">Members-only access</span></h3><p><span data-l="el">Κάθε γραμμή στη βάση προστατεύεται με κανόνες ασφαλείας, ελεγμένους με αυτόματα tests. Τα αρχεία ανοίγουν με προσωρινούς ιδιωτικούς συνδέσμους.</span><span data-l="en">Every database row is protected by security rules verified by automated tests. Files open through short-lived private links.</span></p></div>
+        <div class="reveal d2"><svg><use href="#i-shield"/></svg><h3><span data-l="el">Χωρίς διαφημίσεις και tracking</span><span data-l="en">No ads, no tracking</span></h3><p><span data-l="el">Δεν πουλάμε δεδομένα και δεν έχουμε διαφημίσεις. Μπορείς να διαγράψεις τον λογαριασμό σου όποτε θέλεις, μέσα από την εφαρμογή.</span><span data-l="en">We don't sell data and there are no ads. Delete your account any time, right inside the app.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="sec sec-dark" id="pricing">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <div class="eyebrow"><span class="num">07</span>/ <span data-l="el">ΤΙΜΕΣ</span><span data-l="en">PRICING</span></div>
+        <h2><span data-l="el">Δωρεάν για <em>κάθε σπίτι.</em></span><span data-l="en">Free for <em>every home.</em></span></h2>
+        <p class="sub"><span data-l="el">Το Plus θα έρθει σύντομα για όσους θέλουν περισσότερα.</span><span data-l="en">Plus is coming soon for homes that want more.</span></p>
+      </div>
+      <div class="plans">
+        <div class="plan reveal">
+          <h3><span data-l="el">Δωρεάν</span><span data-l="en">Free</span></h3>
+          <div class="price">0 €</div>
+          <ul>
+            <li><svg><use href="#i-check"/></svg><span data-l="el">Έως 6 μέλη</span><span data-l="en">Up to 6 members</span></li>
+            <li><svg><use href="#i-check"/></svg><span data-l="el">3 λίστες ψωνιών, 6 λογαριασμοί</span><span data-l="en">3 shopping lists, 6 bills</span></li>
+            <li><svg><use href="#i-check"/></svg><span data-l="el">Δουλειές, κουζίνα, σημειώσεις, ημερολόγιο</span><span data-l="en">Chores, kitchen, notes, calendar</span></li>
+            <li><svg><use href="#i-check"/></svg><span data-l="el">250 MB κοινόχρηστα αρχεία</span><span data-l="en">250 MB shared files</span></li>
+          </ul>
+        </div>
+        <div class="plan hot reveal d1">
+          <span class="pill"><span data-l="el">Σύντομα</span><span data-l="en">Coming soon</span></span>
+          <h3>Plus</h3>
+          <div class="price">2,99 € <small><span data-l="el">/ μήνα</span><span data-l="en">/ month</span></small></div>
+          <div class="alt"><span data-l="el">ή 24,99 € τον χρόνο</span><span data-l="en">or €24.99 a year</span></div>
+          <ul>
+            <li><svg><use href="#i-check"/></svg><span data-l="el">Απεριόριστα μέλη, λίστες και λογαριασμοί</span><span data-l="en">Unlimited members, lists and bills</span></li>
+            <li><svg><use href="#i-check"/></svg><span data-l="el">Όλα όσα έχει το Δωρεάν</span><span data-l="en">Everything in Free</span></li>
+            <li><svg><use href="#i-check"/></svg><span data-l="el">Στηρίζεις την ανάπτυξη του Homyx</span><span data-l="en">Support Homyx's development</span></li>
+          </ul>
+        </div>
+        <div class="plan reveal d2">
+          <span class="pill"><span data-l="el">Περιορισμένο</span><span data-l="en">Limited</span></span>
+          <h3>Founders</h3>
+          <div class="price" style="font-size:30px"><span data-l="el">Για τους πρώτους</span><span data-l="en">For early users</span></div>
+          <ul>
+            <li><svg><use href="#i-check"/></svg><span data-l="el">Όλα του Plus</span><span data-l="en">Everything in Plus</span></li>
+            <li><svg><use href="#i-check"/></svg><span data-l="el">Για όσους μας εμπιστεύτηκαν από την αρχή</span><span data-l="en">For the homes that trusted us first</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="plan-note"><span data-l="el">Οι αγορές θα γίνονται μέσα από το Google Play και το Microsoft Store. Οι τελικές τιμές εμφανίζονται εκεί.</span><span data-l="en">Purchases will be made through Google Play and the Microsoft Store, where final prices are shown.</span></p>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section class="sec" id="download">
+    <div class="wrap">
+      <div class="dl reveal">
+        <div>
+          <div class="eyebrow"><span class="num" style="color:var(--gold)">08</span>/ <span data-l="el">ΛΗΨΗ</span><span data-l="en">DOWNLOAD</span></div>
+          <h2><span data-l="el">Έρχεται στα <em>stores.</em></span><span data-l="en">Coming to the <em>stores.</em></span></h2>
+          <p class="sub"><span data-l="el">Το Homyx ετοιμάζεται για το Microsoft Store και το Google Play. Γράψου για να μάθεις πρώτος πότε θα είναι διαθέσιμο.</span><span data-l="en">Homyx is getting ready for the Microsoft Store and Google Play. Get in touch to hear first when it launches.</span></p>
+          <div class="stores">
+            <span class="btn store soon"><svg><use href="#i-win"/></svg><span><small><span data-l="el">Σύντομα στο</span><span data-l="en">Coming soon to</span></small><b>Microsoft Store</b></span></span>
+            <span class="btn store soon"><svg><use href="#i-android"/></svg><span><small><span data-l="el">Σύντομα στο</span><span data-l="en">Coming soon to</span></small><b>Google Play</b></span></span>
+          </div>
+          <div class="reqs"><span data-l="el">Απαιτήσεις: Windows 10 (1809) ή νεότερα · Android 7.0 ή νεότερα · σύνδεση στο internet.</span><span data-l="en">Requirements: Windows 10 (1809) or later · Android 7.0 or later · internet connection.</span></div>
+          <div class="cta" style="margin-top:22px"><a class="btn btn-ghost btn-sm" href="mailto:business.sgml.dev@gmail.com?subject=Homyx"><span data-l="el">Ειδοποίησέ με</span><span data-l="en">Notify me</span></a></div>
+        </div>
+        <img class="icon3d" src="icon.svg" alt="Homyx">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <div class="eyebrow"><span class="num">09</span>/ FAQ</div>
+        <h2><span data-l="el">Συχνές <em>ερωτήσεις.</em></span><span data-l="en">Frequently <em>asked.</em></span></h2>
+      </div>
+      <div class="faq">
+        <details class="reveal"><summary><span data-l="el">Χρειάζεται να έχουν όλοι λογαριασμό;</span><span data-l="en">Does everyone need an account?</span></summary><p><span data-l="el">Οι ενήλικες συνδέονται με email ή Google. Στην έκδοση Windows, τα παιδιά κάτω των 15 μπαίνουν χωρίς email, μόνο με πρόσκληση «παιδί» από τον γονιό.</span><span data-l="en">Adults sign in with email or Google. On Windows, children under 15 join without an email, only through a “child” invite from a parent.</span></p></details>
+        <details class="reveal"><summary><span data-l="el">Δουλεύει ανάμεσα σε Android και Windows;</span><span data-l="en">Does it work across Android and Windows?</span></summary><p><span data-l="el">Ναι. Ο ίδιος λογαριασμός και το ίδιο σπίτι συγχρονίζονται ζωντανά σε όλες τις συσκευές.</span><span data-l="en">Yes. The same account and home sync live on every device.</span></p></details>
+        <details class="reveal"><summary><span data-l="el">Μπορώ να έχω περισσότερα από ένα σπίτια;</span><span data-l="en">Can I have more than one home?</span></summary><p><span data-l="el">Ναι, π.χ. το σπίτι σου και το εξοχικό ή το φοιτητικό. Αλλάζεις σπίτι από το όνομα πάνω αριστερά.</span><span data-l="en">Yes, for example your home and a holiday or student flat. Switch from the name at the top left.</span></p></details>
+        <details class="reveal"><summary><span data-l="el">Τι γίνεται αν διαγράψω τον λογαριασμό μου;</span><span data-l="en">What happens if I delete my account?</span></summary><p><span data-l="el">Ο λογαριασμός και τα προσωπικά σου δεδομένα διαγράφονται οριστικά. Δες τη σελίδα <a href="delete-account.html">Διαγραφή λογαριασμού</a>.</span><span data-l="en">Your account and personal data are permanently deleted. See <a href="delete-account.html">Account deletion</a>.</span></p></details>
+        <details class="reveal"><summary><span data-l="el">Είναι δωρεάν;</span><span data-l="en">Is it free?</span></summary><p><span data-l="el">Ναι. Το Δωρεάν πακέτο καλύπτει τα περισσότερα σπίτια. Το Plus θα προσθέσει απεριόριστα μέλη, λίστες και λογαριασμούς.</span><span data-l="en">Yes. The Free plan covers most homes. Plus will add unlimited members, lists and bills.</span></p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="./"><img src="icon.svg" alt=""><span>Homyx<small>BY GOULYNX</small></span></a>
+        <p><span data-l="el">Το σπίτι σου. Μαζί. Μια εφαρμογή της GOULYNX Software Studio.</span><span data-l="en">Your home. Together. An app by GOULYNX Software Studio.</span></p>
+      </div>
+      <div><h4>Homyx</h4><a href="#features"><span data-l="el">Λειτουργίες</span><span data-l="en">Features</span></a><a href="#pricing"><span data-l="el">Τιμές</span><span data-l="en">Pricing</span></a><a href="#download"><span data-l="el">Λήψη</span><span data-l="en">Download</span></a></div>
+      <div><h4><span data-l="el">Βοήθεια</span><span data-l="en">Help</span></h4><a href="support.html"><span data-l="el">Υποστήριξη</span><span data-l="en">Support</span></a><a href="delete-account.html"><span data-l="el">Διαγραφή λογαριασμού</span><span data-l="en">Delete account</span></a><a href="mailto:business.sgml.dev@gmail.com">Email</a></div>
+      <div><h4><span data-l="el">Νομικά</span><span data-l="en">Legal</span></h4><a href="privacy.html"><span data-l="el">Πολιτική απορρήτου</span><span data-l="en">Privacy policy</span></a><a href="terms.html"><span data-l="el">Όροι χρήσης</span><span data-l="en">Terms of use</span></a></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 GOULYNX Software Studio</span><a href="https://goulynx.vercel.app/el" rel="noopener">goulynx.vercel.app →</a></div>
+  </div>
+</footer>
+
+<script src="site.js?v=11"></script>
+<script type="module" src="hero3d.js?v=11"></script>
 </body>
 </html>

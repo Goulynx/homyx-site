@@ -1,0 +1,2 @@
+{ "name": "Homyx", "short_name": "Homyx", "start_url": "./", "display": "standalone", "background_color": "#07120e", "theme_color": "#07120e",
+  "icons": [ { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }, { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" } ] }
