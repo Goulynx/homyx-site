@@ -109,3 +109,30 @@
     setTimeout(() => { img.src = b.dataset.src; img.onload = () => { img.style.opacity = "1"; }; }, 180);
   }));
 })();
+
+// v3: install tabs, OS-aware download, mobile sticky download button
+(() => {
+  const tabs = [...document.querySelectorAll("[data-install]")];
+  const panels = [...document.querySelectorAll("[data-install-panel]")];
+  const pick = (os) => {
+    tabs.forEach((b) => { const on = b.dataset.install === os; b.classList.toggle("on", on); b.setAttribute("aria-selected", String(on)); });
+    panels.forEach((p) => { p.hidden = p.dataset.installPanel !== os; });
+  };
+  tabs.forEach((b) => b.addEventListener("click", () => pick(b.dataset.install)));
+
+  const ua = navigator.userAgent;
+  const os = /android/i.test(ua) ? "android" : /windows/i.test(ua) ? "windows" : null;
+  if (os) {
+    pick(os);
+    const card = document.querySelector(`.dl-card[data-os="${os}"]`);
+    if (card) { card.classList.add("mine"); card.parentElement.prepend(card); }
+  }
+
+  const mdl = document.querySelector("[data-mdl]"), hero = document.querySelector(".hero"), dl = document.getElementById("download");
+  if (mdl && hero && dl && "IntersectionObserver" in window) {
+    let heroVis = true, dlVis = false;
+    const upd = () => mdl.classList.toggle("show", !heroVis && !dlVis);
+    new IntersectionObserver(([e]) => { heroVis = e.isIntersecting; upd(); }, { threshold: 0.05 }).observe(hero);
+    new IntersectionObserver(([e]) => { dlVis = e.isIntersecting; upd(); }).observe(dl);
+  }
+})();

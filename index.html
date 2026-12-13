@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Homyx — Το σπίτι σου. Μαζί. | GOULYNX</title>
-  <meta name="description" content="Homyx: κοινές λίστες ψωνιών, δουλειές με πόντους, πρόγραμμα γευμάτων, έξοδα, λογαριασμοί και κοινόχρηστα αρχεία για όλο το νοικοκυριό. Για Android και Windows.">
+  <meta name="description" content="Κατέβασε δωρεάν το Homyx 1.2: κοινές λίστες ψωνιών με φωτογραφίες, δουλειές με πόντους, πρόγραμμα γευμάτων, έξοδα, λογαριασμοί και κοινόχρηστα αρχεία για όλο το νοικοκυριό. Για Android και Windows.">
   <meta name="theme-color" content="#07120e">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="img/icon-512.png">
@@ -20,8 +20,8 @@
   <meta property="og:locale" content="el_GR">
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css?v=15">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Homyx","operatingSystem":"Android, Windows","applicationCategory":"LifestyleApplication","publisher":{"@type":"Organization","name":"GOULYNX Software Studio","url":"https://goulynx.vercel.app/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
+  <link rel="stylesheet" href="style.css?v=16">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Homyx","operatingSystem":"Android, Windows","applicationCategory":"LifestyleApplication","publisher":{"@type":"Organization","name":"GOULYNX Software Studio","url":"https://goulynx.vercel.app/"},"softwareVersion":"1.2.0","downloadUrl":"https://homyx.app/#download","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
 </head>
 <body data-title-el="Homyx — Το σπίτι σου. Μαζί. | GOULYNX" data-title-en="Homyx — Your home. Together. | GOULYNX">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -48,6 +48,10 @@
     <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
     <symbol id="i-win" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.6 10.4 4.6v7H3zM11.4 4.45 21 3v8.6h-9.6zM3 12.5h7.4v7L3 18.4zM11.4 12.5H21V21l-9.6-1.4z"/></symbol>
     <symbol id="i-android" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.22A11.4 11.4 0 0 0 12 8.08c-1.74 0-3.4.38-4.92 1.06L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-widget" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
   </defs>
 </svg>
 
@@ -77,14 +81,14 @@
     <img class="hero-fallback" src="icon.svg" alt="">
     <div class="wrap hero-in">
       <div class="hero-copy">
-        <div class="eyebrow">GOULYNX / HOMYX</div>
+        <a class="news-pill" href="#new"><b><span data-l="el">Νέο</span><span data-l="en">New</span></b><span data-l="el">Έκδοση 1.2: φωτογραφίες σε όλο το σπίτι</span><span data-l="en">Version 1.2: photos across your home</span><svg><use href="#i-arrow"/></svg></a>
         <h1><span data-l="el">Το σπίτι σου.<br><em>Μαζί.</em></span><span data-l="en">Your home.<br><em>Together.</em></span></h1>
         <p class="lead">
           <span data-l="el">Ψώνια, δουλειές, γεύματα, έξοδα, λογαριασμοί και αρχεία, σε μία εφαρμογή που μοιράζεται όλο το σπίτι. Για οικογένειες, ζευγάρια και συγκάτοικους.</span>
           <span data-l="en">Shopping, chores, meals, spending, bills and files, in one app the whole home shares. For families, couples and roommates.</span>
         </p>
         <div class="cta">
-          <a class="btn btn-gold" href="#download"><span data-l="el">Κατέβασε το Homyx</span><span data-l="en">Get Homyx</span><svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-gold" href="#download" data-dl-primary><svg><use href="#i-download"/></svg><span data-l="el">Κατέβασε δωρεάν</span><span data-l="en">Download free</span></a>
           <a class="btn btn-ghost" href="#showcase"><span data-l="el">Δες την εφαρμογή</span><span data-l="en">See the app</span></a>
         </div>
         <div class="hero-meta">
@@ -171,6 +175,30 @@
     </div>
   </section>
 
+  <!-- NEW IN 1.2 -->
+  <section class="sec sec-new" id="new">
+    <div class="wrap split new-split">
+      <div class="reveal">
+        <div class="eyebrow"><span class="num">1.2</span>/ <span data-l="el">ΝΕΟ</span><span data-l="en">NEW</span></div>
+        <h2><span data-l="el">Το σπίτι σας, <em>με πρόσωπα.</em></span><span data-l="en">Your home, <em>with faces.</em></span></h2>
+        <p class="sub"><span data-l="el">Φωτογραφίες προφίλ, φωτογραφία του σπιτιού στην αρχική και φωτογραφίες στα προϊόντα, για να παίρνει κανείς πάντα το σωστό γάλα.</span><span data-l="en">Profile photos, a photo of your home on the home screen and photos on shopping items, so nobody brings the wrong milk again.</span></p>
+        <div class="new-grid">
+          <div class="new-card"><span class="ico i-green"><svg><use href="#i-users"/></svg></span><b><span data-l="el">Φωτογραφίες μελών</span><span data-l="en">Member photos</span></b><p><span data-l="el">Παντού: δουλειές, ψώνια, σημειώσεις.</span><span data-l="en">Everywhere: chores, shopping, notes.</span></p></div>
+          <div class="new-card"><span class="ico i-terra"><svg><use href="#i-camera"/></svg></span><b><span data-l="el">Εξώφυλλο σπιτιού</span><span data-l="en">Home cover</span></b><p><span data-l="el">Η αρχική οθόνη γίνεται δική σας.</span><span data-l="en">Make the home screen yours.</span></p></div>
+          <div class="new-card"><span class="ico i-blue"><svg><use href="#i-cart"/></svg></span><b><span data-l="el">Φωτογραφία στο προϊόν</span><span data-l="en">Item photos</span></b><p><span data-l="el">Δείξε ακριβώς ποιο θέλεις.</span><span data-l="en">Show exactly which one you mean.</span></p></div>
+          <div class="new-card"><span class="ico i-violet"><svg><use href="#i-widget"/></svg></span><b><span data-l="el">Widget & ειδοποιήσεις</span><span data-l="en">Widget & alerts</span></b><p><span data-l="el">Στην αρχική οθόνη του Android και στα Windows.</span><span data-l="en">On your Android home screen and on Windows.</span></p></div>
+        </div>
+        <p class="fine"><svg><use href="#i-lock"/></svg><span data-l="el">Ιδιωτικές: τις βλέπουν μόνο τα μέλη του σπιτιού. Μικραίνουν και χάνουν τα στοιχεία τοποθεσίας πριν ανέβουν.</span><span data-l="en">Private: only your home's members see them. Resized, with location data removed, before upload.</span></p>
+      </div>
+      <div class="new-stage reveal d1" aria-hidden="true">
+        <div class="new-phone back"><img src="img/phone-lists.webp" alt="" loading="lazy" width="640" height="1385"></div>
+        <div class="new-phone front"><img src="img/phone-members.webp" alt="" loading="lazy" width="640" height="1385"></div>
+        <div class="float-chip c1"><span class="dot"></span><span data-l="el">Η Ελένη άλλαξε φωτογραφία</span><span data-l="en">Eleni updated her photo</span></div>
+        <div class="float-chip c2">📷 <span data-l="el">Γάλα · 2 λίτρα</span><span data-l="en">Milk · 2 L</span></div>
+      </div>
+    </div>
+  </section>
+
   <!-- SHOWCASE -->
   <section class="sec sec-dark" id="showcase">
     <div class="wrap">
@@ -182,19 +210,19 @@
       <div class="stage" data-stage>
         <div class="stage-glow"></div>
         <div class="phones" data-phones>
-          <div class="phone p1"><img src="img/phone-files.webp" alt="Homyx: κοινόχρηστα αρχεία" loading="lazy"></div>
-          <div class="phone p2"><img src="img/phone-lists.webp" alt="Homyx: λίστα αγορών" loading="lazy"></div>
-          <div class="phone p3"><img src="img/phone-home.webp" alt="Homyx: αρχική οθόνη" loading="lazy"></div>
-          <div class="phone p4"><img src="img/phone-kitchen.webp" alt="Homyx: κουζίνα" loading="lazy"></div>
-          <div class="phone p5"><img src="img/phone-tasks.webp" alt="Homyx: δουλειές σε σκοτεινό θέμα" loading="lazy"></div>
+          <div class="phone p1"><img src="img/phone-members.webp" alt="Homyx: μέλη με φωτογραφίες" loading="lazy" width="640" height="1385"></div>
+          <div class="phone p2"><img src="img/phone-lists.webp" alt="Homyx: λίστα αγορών" loading="lazy" width="640" height="1385"></div>
+          <div class="phone p3"><img src="img/phone-home.webp" alt="Homyx: αρχική οθόνη" loading="lazy" width="640" height="1385"></div>
+          <div class="phone p4"><img src="img/phone-kitchen.webp" alt="Homyx: κουζίνα" loading="lazy" width="640" height="1385"></div>
+          <div class="phone p5"><img src="img/phone-home-dark.webp" alt="Homyx: σκοτεινό θέμα" loading="lazy" width="640" height="1385"></div>
         </div>
       </div>
       <div class="tabs-3d" role="tablist" data-phone-tabs>
         <button class="on" data-show="phone-home"><span data-l="el">Αρχική</span><span data-l="en">Home</span></button>
         <button data-show="phone-lists"><span data-l="el">Ψώνια</span><span data-l="en">Shopping</span></button>
         <button data-show="phone-kitchen"><span data-l="el">Κουζίνα</span><span data-l="en">Kitchen</span></button>
-        <button data-show="phone-files"><span data-l="el">Αρχεία</span><span data-l="en">Files</span></button>
-        <button data-show="phone-tasks"><span data-l="el">Δουλειές</span><span data-l="en">Chores</span></button>
+        <button data-show="phone-members"><span data-l="el">Μέλη</span><span data-l="en">Members</span></button>
+        <button data-show="phone-home-dark"><span data-l="el">Σκοτεινό</span><span data-l="en">Dark</span></button>
       </div>
     </div>
   </section>
@@ -216,7 +244,7 @@
         <p class="sub"><span data-l="el">Η ίδια εφαρμογή, σχεδιασμένη για μεγάλη οθόνη.</span><span data-l="en">The same app, designed for a big screen.</span></p>
         <ul class="checks">
           <li><svg><use href="#i-check"/></svg><span data-l="el">Πλαϊνό μενού που μαζεύεται, συντομεύσεις Ctrl 1–9, Ctrl N, Ctrl K</span><span data-l="en">Collapsible sidebar, Ctrl 1–9, Ctrl N and Ctrl K shortcuts</span></li>
-          <li><svg><use href="#i-check"/></svg><span data-l="el">Ειδοποιήσεις Windows όταν κάποιος πάει για ψώνια ή σου αναθέσει δουλειά</span><span data-l="en">Windows notifications when someone goes shopping or assigns you a chore</span></li>
+          <li><svg><use href="#i-check"/></svg><span data-l="el">Ειδοποιήσεις Windows, ακόμα και με κλειστό παράθυρο: το Homyx μένει δίπλα στο ρολόι</span><span data-l="en">Windows notifications even with the window closed: Homyx stays by the clock</span></li>
           <li><svg><use href="#i-check"/></svg><span data-l="el">Σύρε αρχεία από τον υπολογιστή για να τα μοιραστείς με το σπίτι</span><span data-l="en">Drag files from your PC to share them with the home</span></li>
           <li><svg><use href="#i-check"/></svg><span data-l="el">Σύνδεση με Google ή με email</span><span data-l="en">Sign in with Google or email</span></li>
         </ul>
@@ -224,10 +252,11 @@
       <div class="window-stage reveal d1">
         <div class="window" data-window>
           <div class="window-bar"><i></i><i></i><i></i><span>Homyx</span></div>
-          <img src="img/desktop-home.webp" alt="Homyx στα Windows" loading="lazy" data-win-img>
+          <img src="img/desktop-home.webp" alt="Homyx στα Windows" loading="lazy" width="1800" height="1125" data-win-img>
         </div>
         <div class="tabs-3d light" data-win-tabs>
           <button class="on" data-src="img/desktop-home.webp"><span data-l="el">Αρχική</span><span data-l="en">Home</span></button>
+          <button data-src="img/desktop-lists.webp"><span data-l="el">Ψώνια</span><span data-l="en">Shopping</span></button>
           <button data-src="img/desktop-kitchen.webp"><span data-l="el">Κουζίνα</span><span data-l="en">Kitchen</span></button>
           <button data-src="img/desktop-dark.webp"><span data-l="el">Σκοτεινό θέμα</span><span data-l="en">Dark theme</span></button>
         </div>
@@ -328,18 +357,49 @@
   <section class="sec" id="download">
     <div class="wrap">
       <div class="dl reveal">
-        <div>
+        <div class="dl-copy">
           <div class="eyebrow"><span class="num" style="color:var(--gold)">08</span>/ <span data-l="el">ΛΗΨΗ</span><span data-l="en">DOWNLOAD</span></div>
-          <h2><span data-l="el">Έρχεται στα <em>stores.</em></span><span data-l="en">Coming to the <em>stores.</em></span></h2>
-          <p class="sub"><span data-l="el">Το Homyx ετοιμάζεται για το Microsoft Store και το Google Play. Γράψου για να μάθεις πρώτος πότε θα είναι διαθέσιμο.</span><span data-l="en">Homyx is getting ready for the Microsoft Store and Google Play. Get in touch to hear first when it launches.</span></p>
+          <h2><span data-l="el">Δοκίμασέ το <em>σήμερα.</em></span><span data-l="en">Try it <em>today.</em></span></h2>
+          <p class="sub"><span data-l="el">Η πρώιμη έκδοση 1.2 είναι διαθέσιμη δωρεάν, πριν φτάσει στα stores. Κατέβασέ τη, φτιάξε το σπίτι σου και κάλεσε την οικογένεια.</span><span data-l="en">Early-access version 1.2 is free to download before it reaches the stores. Get it, create your home and invite your family.</span></p>
+          <div class="dl-cards">
+            <a class="dl-card" data-os="android" href="https://github.com/Goulynx/homyx-site/releases/latest/download/Homyx.apk" download>
+              <span class="dl-ico"><svg><use href="#i-android"/></svg></span>
+              <span class="dl-text"><small><span data-l="el">Κατέβασε για</span><span data-l="en">Download for</span></small><b>Android</b><em>APK · 21 MB · Android 7+</em></span>
+              <svg class="dl-arrow"><use href="#i-download"/></svg>
+            </a>
+            <a class="dl-card" data-os="windows" href="https://github.com/Goulynx/homyx-site/releases/latest/download/Homyx.exe" download>
+              <span class="dl-ico"><svg><use href="#i-win"/></svg></span>
+              <span class="dl-text"><small><span data-l="el">Κατέβασε για</span><span data-l="en">Download for</span></small><b>Windows</b><em>EXE · 4,4 MB · Windows 10/11</em></span>
+              <svg class="dl-arrow"><use href="#i-download"/></svg>
+            </a>
+          </div>
+          <div class="beta-note"><b>Beta</b><span data-l="el">Πρώιμη έκδοση: αν βρεις κάτι που δεν δουλεύει, γράψε μας στο <a href="mailto:support@homyx.app?subject=Homyx%201.2%20beta">support@homyx.app</a>.</span><span data-l="en">Early access: if something doesn't work, tell us at <a href="mailto:support@homyx.app?subject=Homyx%201.2%20beta">support@homyx.app</a>.</span></div>
           <div class="stores">
             <span class="btn store soon"><svg><use href="#i-win"/></svg><span><small><span data-l="el">Σύντομα στο</span><span data-l="en">Coming soon to</span></small><b>Microsoft Store</b></span></span>
             <span class="btn store soon"><svg><use href="#i-android"/></svg><span><small><span data-l="el">Σύντομα στο</span><span data-l="en">Coming soon to</span></small><b>Google Play</b></span></span>
           </div>
-          <div class="reqs"><span data-l="el">Απαιτήσεις: Windows 10 (1809) ή νεότερα · Android 7.0 ή νεότερα · σύνδεση στο internet.</span><span data-l="en">Requirements: Windows 10 (1809) or later · Android 7.0 or later · internet connection.</span></div>
-          <div class="cta" style="margin-top:22px"><a class="btn btn-ghost btn-sm" href="mailto:support@homyx.app?subject=Homyx"><span data-l="el">Ειδοποίησέ με</span><span data-l="en">Notify me</span></a></div>
         </div>
-        <img class="icon3d" src="icon.svg" alt="Homyx">
+        <div class="install">
+          <div class="install-tabs" role="tablist">
+            <button class="on" data-install="android" role="tab" aria-selected="true"><svg><use href="#i-android"/></svg>Android</button>
+            <button data-install="windows" role="tab" aria-selected="false"><svg><use href="#i-win"/></svg>Windows</button>
+          </div>
+          <ol class="install-steps" data-install-panel="android">
+            <li><span data-l="el">Πάτα <b>Κατέβασε για Android</b> από το κινητό σου.</span><span data-l="en">Tap <b>Download for Android</b> on your phone.</span></li>
+            <li><span data-l="el">Άνοιξε το <b>Homyx.apk</b> από τις λήψεις. Αν ζητηθεί, επίτρεψε στον browser την <b>εγκατάσταση άγνωστων εφαρμογών</b>.</span><span data-l="en">Open <b>Homyx.apk</b> from your downloads. If asked, allow your browser to <b>install unknown apps</b>.</span></li>
+            <li><span data-l="el">Πάτα <b>Εγκατάσταση</b>, άνοιξε το Homyx και φτιάξε λογαριασμό.</span><span data-l="en">Tap <b>Install</b>, open Homyx and create your account.</span></li>
+          </ol>
+          <ol class="install-steps" data-install-panel="windows" hidden>
+            <li><span data-l="el">Κατέβασε το <b>Homyx.exe</b> και άνοιξέ το. Δεν χρειάζεται εγκατάσταση.</span><span data-l="en">Download <b>Homyx.exe</b> and open it. No installation needed.</span></li>
+            <li><span data-l="el">Αν εμφανιστεί «Τα Windows προστάτευσαν τον υπολογιστή σας», πάτα <b>Περισσότερες πληροφορίες → Εκτέλεση</b>. Εμφανίζεται επειδή η πρώιμη έκδοση δεν έχει ακόμα υπογραφή από το Microsoft Store.</span><span data-l="en">If you see “Windows protected your PC”, choose <b>More info → Run anyway</b>. It appears because the early version is not yet signed through the Microsoft Store.</span></li>
+            <li><span data-l="el">Σύνδεση με Google ή email. Αν θέλεις, ενεργοποίησε από τις Ρυθμίσεις την <b>εκκίνηση με τα Windows</b>.</span><span data-l="en">Sign in with Google or email. Optionally turn on <b>start with Windows</b> in Settings.</span></li>
+          </ol>
+          <details class="checksums"><summary><span data-l="el">Έλεγχος αρχείων (SHA-256)</span><span data-l="en">Verify files (SHA-256)</span></summary>
+            <p><code>Homyx.apk</code><br><code class="hash">6d63b12d84a36138b78369f358af89cedc7e6133009794f30abf584de8013bce</code></p>
+            <p><code>Homyx.exe</code><br><code class="hash">f805c8126509955ec338cc8c9ce753b41e21f2a78c58ddfbc90f7e1dde0c675d</code></p>
+          </details>
+          <div class="reqs"><span data-l="el">Απαιτήσεις: Windows 10 (1809) ή νεότερα, 64-bit · Android 7.0 ή νεότερα · σύνδεση στο internet.</span><span data-l="en">Requirements: Windows 10 (1809) or later, 64-bit · Android 7.0 or later · internet connection.</span></div>
+        </div>
       </div>
     </div>
   </section>
@@ -356,6 +416,9 @@
         <details class="reveal"><summary><span data-l="el">Δουλεύει ανάμεσα σε Android και Windows;</span><span data-l="en">Does it work across Android and Windows?</span></summary><p><span data-l="el">Ναι. Ο ίδιος λογαριασμός και το ίδιο σπίτι συγχρονίζονται ζωντανά σε όλες τις συσκευές.</span><span data-l="en">Yes. The same account and home sync live on every device.</span></p></details>
         <details class="reveal"><summary><span data-l="el">Μπορώ να έχω περισσότερα από ένα σπίτια;</span><span data-l="en">Can I have more than one home?</span></summary><p><span data-l="el">Ναι, π.χ. το σπίτι σου και το εξοχικό ή το φοιτητικό. Αλλάζεις σπίτι από το όνομα πάνω αριστερά.</span><span data-l="en">Yes, for example your home and a holiday or student flat. Switch from the name at the top left.</span></p></details>
         <details class="reveal"><summary><span data-l="el">Τι γίνεται αν διαγράψω τον λογαριασμό μου;</span><span data-l="en">What happens if I delete my account?</span></summary><p><span data-l="el">Ο λογαριασμός και τα προσωπικά σου δεδομένα διαγράφονται οριστικά. Δες τη σελίδα <a href="delete-account.html">Διαγραφή λογαριασμού</a>.</span><span data-l="en">Your account and personal data are permanently deleted. See <a href="delete-account.html">Account deletion</a>.</span></p></details>
+        <details class="reveal"><summary><span data-l="el">Είναι ασφαλές να κατεβάσω το APK από εδώ;</span><span data-l="en">Is it safe to download the APK here?</span></summary><p><span data-l="el">Ναι. Είναι η ίδια εφαρμογή που υποβάλλεται στο Google Play, υπογεγραμμένη από τη GOULYNX, και φιλοξενείται στο επίσημο GitHub μας. Μπορείς να ελέγξεις το SHA-256 στην ενότητα Λήψη.</span><span data-l="en">Yes. It is the same app submitted to Google Play, signed by GOULYNX and hosted on our official GitHub. You can check the SHA-256 in the Download section.</span></p></details>
+        <details class="reveal"><summary><span data-l="el">Θα ενημερώνεται αυτόματα;</span><span data-l="en">Will it update automatically?</span></summary><p><span data-l="el">Η πρώιμη έκδοση όχι: κατέβασε τη νέα από εδώ όταν βγει, χωρίς να χαθούν δεδομένα. Μόλις το Homyx μπει στο Google Play και στο Microsoft Store, οι ενημερώσεις θα γίνονται από εκεί.</span><span data-l="en">The early version does not: download the new one here when it is out, without losing data. Once Homyx is on Google Play and the Microsoft Store, updates will come from there.</span></p></details>
+        <details class="reveal"><summary><span data-l="el">Ποιος βλέπει τις φωτογραφίες μου;</span><span data-l="en">Who can see my photos?</span></summary><p><span data-l="el">Μόνο τα μέλη του σπιτιού σου. Αποθηκεύονται ιδιωτικά στην ΕΕ, ανοίγουν με προσωρινούς συνδέσμους και αφαιρούνται τα στοιχεία τοποθεσίας τους.</span><span data-l="en">Only your home's members. They are stored privately in the EU, open through short-lived links, and have their location data removed.</span></p></details>
         <details class="reveal"><summary><span data-l="el">Είναι δωρεάν;</span><span data-l="en">Is it free?</span></summary><p><span data-l="el">Ναι. Το Δωρεάν πακέτο καλύπτει τα περισσότερα σπίτια. Το Plus θα προσθέσει απεριόριστα μέλη, λίστες και λογαριασμούς.</span><span data-l="en">Yes. The Free plan covers most homes. Plus will add unlimited members, lists and bills.</span></p></details>
       </div>
     </div>
@@ -369,7 +432,7 @@
         <a class="brand" href="./"><img src="icon.svg" alt=""><span>Homyx<small>BY GOULYNX</small></span></a>
         <p><span data-l="el">Το σπίτι σου. Μαζί. Μια εφαρμογή της GOULYNX Software Studio.</span><span data-l="en">Your home. Together. An app by GOULYNX Software Studio.</span></p>
       </div>
-      <div><h4>Homyx</h4><a href="#features"><span data-l="el">Λειτουργίες</span><span data-l="en">Features</span></a><a href="#pricing"><span data-l="el">Τιμές</span><span data-l="en">Pricing</span></a><a href="#download"><span data-l="el">Λήψη</span><span data-l="en">Download</span></a></div>
+      <div><h4>Homyx</h4><a href="#new"><span data-l="el">Νέο στην 1.2</span><span data-l="en">New in 1.2</span></a><a href="#features"><span data-l="el">Λειτουργίες</span><span data-l="en">Features</span></a><a href="#pricing"><span data-l="el">Τιμές</span><span data-l="en">Pricing</span></a><a href="#download"><span data-l="el">Λήψη</span><span data-l="en">Download</span></a></div>
       <div><h4><span data-l="el">Βοήθεια</span><span data-l="en">Help</span></h4><a href="support.html"><span data-l="el">Υποστήριξη</span><span data-l="en">Support</span></a><a href="delete-account.html"><span data-l="el">Διαγραφή λογαριασμού</span><span data-l="en">Delete account</span></a><a href="mailto:support@homyx.app">Email</a></div>
       <div><h4><span data-l="el">Νομικά</span><span data-l="en">Legal</span></h4><a href="privacy.html"><span data-l="el">Πολιτική απορρήτου</span><span data-l="en">Privacy policy</span></a><a href="terms.html"><span data-l="el">Όροι χρήσης</span><span data-l="en">Terms of use</span></a></div>
     </div>
@@ -377,7 +440,9 @@
   </div>
 </footer>
 
-<script src="site.js?v=15"></script>
-<script type="module" src="hero3d.js?v=15"></script>
+<a class="m-dl" href="#download" data-mdl><svg><use href="#i-download"/></svg><span data-l="el">Κατέβασε δωρεάν</span><span data-l="en">Download free</span></a>
+
+<script src="site.js?v=16"></script>
+<script type="module" src="hero3d.js?v=16"></script>
 </body>
 </html>
