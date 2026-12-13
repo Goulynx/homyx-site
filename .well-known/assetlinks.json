@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.goulynx.homyx",
+      "sha256_cert_fingerprints": [
+        "D2:F7:AA:4C:5C:A8:F0:87:47:15:B1:9F:B3:96:27:C6:C4:31:23:A2:91:B0:71:1A:19:9B:22:C5:FF:8A:E8:29"
+      ]
+    }
+  }
+]
