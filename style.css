@@ -324,3 +324,17 @@ html[lang="el"] [data-l="en"], html[lang="en"] [data-l="el"] { display: none !im
 .tabs-3d.light button { color: var(--ink-2); background: #fff; border-color: var(--line); }
 .tabs-3d.light button.on { background: var(--ink); color: #fff; border-color: var(--ink); }
 .window img { transition: opacity 0.25s; }
+
+/* invite page */
+.join-hero { text-align: center; padding-bottom: 90px; }
+.join-hero .eyebrow { justify-content: center; }
+.join-hero p { margin: 0 auto; }
+.join-hero h1 em { font-style: italic; background: linear-gradient(90deg, var(--terra-2), var(--gold)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.join-icon { display: block; margin: 0 auto 22px; filter: drop-shadow(0 24px 40px rgba(0, 0, 0, 0.5)); animation: float2 5s ease-in-out infinite; }
+@keyframes float2 { 50% { transform: translateY(-8px) rotate(-2deg); } }
+.join-card { margin: 36px auto 0; max-width: 520px; padding: 28px; border-radius: 26px; background: rgba(255, 255, 255, 0.06); border: 1px solid var(--line-d); backdrop-filter: blur(10px); display: grid; gap: 14px; justify-items: center; }
+.join-card[hidden] { display: none; }
+.join-label { font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+.join-code { font: 600 clamp(36px, 8vw, 52px)/1 ui-monospace, "Cascadia Code", Consolas, monospace; letter-spacing: 0.12em; color: #fff; }
+.join-card .cta { justify-content: center; margin: 6px 0 0; }
+.join-bad { color: rgba(255, 255, 255, 0.8); }
