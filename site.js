@@ -8,6 +8,9 @@
     html.lang = l; localStorage.setItem("homyx-site-lang", l);
     const t = document.querySelector(`[data-title-${l}]`);
     if (t) document.title = t.getAttribute(`data-title-${l}`);
+    // Microsoft Store page in the visitor's language
+    const store = "https://apps.microsoft.com/detail/9p6ts5g2nhdv" + (l === "en" ? "?hl=en-US&gl=US" : "?hl=el-GR&gl=GR");
+    document.querySelectorAll("[data-store]").forEach((a) => { if (!a.hasAttribute("data-android")) a.href = store; });
   };
   setLang(lang);
   document.querySelectorAll("[data-lang-toggle]").forEach((b) => b.addEventListener("click", () => setLang(html.lang === "el" ? "en" : "el")));
@@ -126,6 +129,16 @@
     pick(os);
     const card = document.querySelector(`.dl-card[data-os="${os}"]`);
     if (card) { card.classList.add("mine"); card.parentElement.prepend(card); }
+  }
+
+  // Android visitors: the app is not on Google Play yet, so the sticky button points to the download section.
+  const stickyBtn = document.querySelector("[data-mdl]");
+  if (stickyBtn && os === "android") {
+    stickyBtn.setAttribute("data-android", "");
+    stickyBtn.href = "#download"; stickyBtn.removeAttribute("target");
+    stickyBtn.querySelector("svg use")?.setAttribute("href", "#i-android");
+    const tx = stickyBtn.querySelector("[data-mdl-text]");
+    if (tx) tx.innerHTML = '<span data-l="el">Android: έρχεται σύντομα</span><span data-l="en">Android: coming soon</span>';
   }
 
   const mdl = document.querySelector("[data-mdl]"), hero = document.querySelector(".hero"), dl = document.getElementById("download");
