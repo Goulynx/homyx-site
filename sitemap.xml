@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://homyx.app/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://homyx.app/privacy.html</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://homyx.app/terms.html</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://homyx.app/support.html</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://homyx.app/delete-account.html</loc><lastmod>2026-12-12</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://homyx.app/</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://homyx.app/"/><xhtml:link rel="alternate" hreflang="en" href="https://homyx.app/en/"/></url>
+  <url><loc>https://homyx.app/en/</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://homyx.app/"/><xhtml:link rel="alternate" hreflang="en" href="https://homyx.app/en/"/></url>
+  <url><loc>https://homyx.app/beta</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://homyx.app/beta"/><xhtml:link rel="alternate" hreflang="en" href="https://homyx.app/en/beta"/></url>
+  <url><loc>https://homyx.app/en/beta</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://homyx.app/beta"/><xhtml:link rel="alternate" hreflang="en" href="https://homyx.app/en/beta"/></url>
+  <url><loc>https://homyx.app/support.html</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://homyx.app/support.html"/><xhtml:link rel="alternate" hreflang="en" href="https://homyx.app/en/support.html"/></url>
+  <url><loc>https://homyx.app/en/support.html</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://homyx.app/support.html"/><xhtml:link rel="alternate" hreflang="en" href="https://homyx.app/en/support.html"/></url>
+  <url><loc>https://homyx.app/privacy.html</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://homyx.app/privacy.html"/><xhtml:link rel="alternate" hreflang="en" href="https://homyx.app/en/privacy.html"/></url>
+  <url><loc>https://homyx.app/en/privacy.html</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://homyx.app/privacy.html"/><xhtml:link rel="alternate" hreflang="en" href="https://homyx.app/en/privacy.html"/></url>
+  <url><loc>https://homyx.app/terms.html</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://homyx.app/terms.html"/><xhtml:link rel="alternate" hreflang="en" href="https://homyx.app/en/terms.html"/></url>
+  <url><loc>https://homyx.app/en/terms.html</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://homyx.app/terms.html"/><xhtml:link rel="alternate" hreflang="en" href="https://homyx.app/en/terms.html"/></url>
+  <url><loc>https://homyx.app/delete-account.html</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://homyx.app/delete-account.html"/><xhtml:link rel="alternate" hreflang="en" href="https://homyx.app/en/delete-account.html"/></url>
+  <url><loc>https://homyx.app/en/delete-account.html</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="el" href="https://homyx.app/delete-account.html"/><xhtml:link rel="alternate" hreflang="en" href="https://homyx.app/en/delete-account.html"/></url>
 </urlset>
