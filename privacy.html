@@ -8,16 +8,16 @@
 <link rel="canonical" href="https://homyx.app/privacy.html">
 <link rel="alternate" hreflang="el" href="https://homyx.app/privacy.html">
 <link rel="alternate" hreflang="en" href="https://homyx.app/en/privacy.html">
-<link rel="alternate" hreflang="x-default" href="https://homyx.app/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://homyx.app/en/privacy.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Homyx"><meta property="og:title" content="Πολιτική Απορρήτου | Homyx"><meta property="og:description" content="Ποια δεδομένα συλλέγει το Homyx, πού αποθηκεύονται, ποιος τα βλέπει και πώς τα διαγράφεις."><meta property="og:url" content="https://homyx.app/privacy.html"><meta property="og:image" content="https://homyx.app/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Το Homyx στα Windows, με το σύνθημα «Το σπίτι σου. Μαζί.»"><meta property="og:locale" content="el_GR"><meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b241d">
-<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/img/icon-512.png"><link rel="manifest" href="/manifest.webmanifest">
-<script>(()=>{var d=document.documentElement;var u=navigator.userAgent;d.classList.add("js",/Android/i.test(u)?"android":/iPhone|iPad|iPod/.test(u)||/Mac/.test(u)&&navigator.maxTouchPoints>1?"ios":"desk");try{if(localStorage.getItem("homyx-beta-bar"))d.classList.add("nobar");var k="homyx-site-lang",q=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem(k),w=q==="en"||q==="el"?q:s;if(q==="en"||q==="el")localStorage.setItem(k,q);if((w==="en"||w==="el")&&w!=="el"){var p=location.pathname.replace(/^\/en(?=\/|$)/,"")||"/";location.replace((w==="en"?"/en":"")+p+location.hash)}}catch(e){}})()</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/icon.svg" sizes="any" type="image/svg+xml"><link rel="icon" href="/img/icon-192.png" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/img/icon-512.png"><link rel="manifest" href="/manifest.webmanifest">
+<script>(()=>{var d=document.documentElement;var u=navigator.userAgent,m;d.classList.add("js",/Android/i.test(u)?"android":/iPhone|iPad|iPod/.test(u)||/Mac/.test(u)&&navigator.maxTouchPoints>1?"ios":"desk");try{m=localStorage.getItem("homyx-motion")}catch(e){}if(m?m==="off":matchMedia("(prefers-reduced-motion:reduce)").matches)d.classList.add("still");try{if(localStorage.getItem("homyx-beta-bar"))d.classList.add("nobar");var k="homyx-site-lang",q=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem(k),w=q==="en"||q==="el"?q:s;if(q==="en"||q==="el")localStorage.setItem(k,q);if((w==="en"||w==="el")&&w!=="el"){var p=location.pathname.replace(/^\/en(?=\/|$)/,"")||"/";location.replace((w==="en"?"/en":"")+p+location.hash)}}catch(e){}})()</script>
 <link rel="preload" href="/fonts/display-greek-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/inter-greek.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=201dcc95">
-
-<script defer src="/site.js?v=cb8dc683"></script>
+<link rel="stylesheet" href="/style.css?v=613dad71">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Homyx","item":"https://homyx.app/"},{"@type":"ListItem","position":2,"name":"Πολιτική απορρήτου","item":"https://homyx.app/privacy.html"}]}</script>
+<script defer src="/site.js?v=0e6a7921"></script>
 </head>
 <body data-share-title="Homyx" data-share-url="https://apps.microsoft.com/detail/9p6ts5g2nhdv?hl=el-GR&amp;gl=GR" data-share-ok="Το link αντιγράφηκε. Στείλ’ το στον υπολογιστή σου." data-beta-url="https://homyx.app/beta" data-beta-text="Δοκίμασε μαζί μου το Homyx για Android:" data-copy-ok="Αντιγράφηκε" data-copy-bad="Δεν αντιγράφηκε. Επίλεξε το κείμενο και αντέγραψέ το με το χέρι." data-share-done="Ευχαριστούμε που το μοιράζεσαι!">
 <svg width="0" height="0" class="sprite" aria-hidden="true"><symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol><symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol></svg><a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
@@ -27,52 +27,76 @@
 <a class="lang" href="/en/privacy.html" hreflang="en" lang="en" data-lang="en">English</a>
 <a class="btn btn-gold btn-sm" href="/#download">Λήψη</a>
 <button class="menu-btn" type="button" data-menu aria-controls="nav" aria-expanded="false" aria-label="Μενού"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div></header>
-<main id="main" tabindex="-1"><section class="doc-hero"><div class="wrap"><h1>Πολιτική Απορρήτου</h1><p class="lead">Πώς συλλέγουμε, χρησιμοποιούμε και προστατεύουμε τα δεδομένα σας στο Homyx.</p></div></section><section class="doc"><div class="wrap"><article><p class="meta">Τελευταία ενημέρωση: 12 Δεκεμβρίου 2026</p>
+<main id="main" tabindex="-1"><section class="doc-hero"><div class="wrap"><nav class="crumbs" aria-label="Διαδρομή"><ol><li><a href="/">Homyx</a></li><li aria-current="page">Πολιτική απορρήτου</li></ol></nav><h1>Πολιτική Απορρήτου</h1><p class="lead">Πώς συλλέγουμε, χρησιμοποιούμε και προστατεύουμε τα δεδομένα σας στο Homyx.</p></div></section><section class="doc"><div class="wrap"><article><p class="meta">Τελευταία ενημέρωση: 26 Δεκεμβρίου 2026</p>
+
+      <h2>Με λίγα λόγια</h2>
+      <ul>
+        <li>Κρατάμε μόνο όσα χρειάζεται η εφαρμογή για να λειτουργήσει.</li>
+        <li>Η βάση δεδομένων βρίσκεται στη Φρανκφούρτη. Όσα γράφετε τα βλέπουν τα μέλη του σπιτιού σας.</li>
+        <li>Δεν υπάρχουν διαφημίσεις ούτε εργαλεία παρακολούθησης, και δεν πουλάμε δεδομένα.</li>
+        <li>Διαγράφετε τον λογαριασμό σας όποτε θέλετε.</li>
+      </ul>
 
       <h2>Ποιοι είμαστε</h2>
-      <p>Υπεύθυνος επεξεργασίας για την εφαρμογή Homyx: <strong>GOULYNX Software Studio</strong> (εκδότης στα app stores: SGML). Επικοινωνία για θέματα απορρήτου: <a href="mailto:support@homyx.app">support@homyx.app</a>.</p>
+      <p>Υπεύθυνος επεξεργασίας για την εφαρμογή Homyx και την ιστοσελίδα homyx.app: <strong>GOULYNX Software Studio</strong> (εκδότης στα app stores: SGML). Επικοινωνία για θέματα απορρήτου: <a href="mailto:support@homyx.app">support@homyx.app</a>.</p>
 
       <h2>Τι δεδομένα συλλέγουμε</h2>
       <table>
         <tr><th scope="col">Δεδομένα</th><th scope="col">Σκοπός</th><th scope="col">Νομική βάση (ΓΚΠΔ)</th></tr>
-        <tr><td data-h="Δεδομένα">Email, κωδικός (αποθηκεύεται μόνο ως hash), όνομα εμφάνισης</td><td data-h="Σκοπός">Δημιουργία και σύνδεση λογαριασμού</td><td data-h="Νομική βάση (ΓΚΠΔ)">Εκτέλεση σύμβασης (άρθ. 6.1.β)</td></tr>
+        <tr><td data-h="Δεδομένα">Email, κωδικός (αποθηκεύεται μόνο ως hash), όνομα εμφάνισης, γλώσσα</td><td data-h="Σκοπός">Δημιουργία λογαριασμού, σύνδεση και επαναφορά κωδικού</td><td data-h="Νομική βάση (ΓΚΠΔ)">Εκτέλεση σύμβασης (άρθ. 6.1.β)</td></tr>
         <tr><td data-h="Δεδομένα">Αν επιλέξετε «Σύνδεση μέσω Google»: email, όνομα, φωτογραφία προφίλ και αναγνωριστικό λογαριασμού Google (scopes <code>openid</code>, <code>email</code>, <code>profile</code>)</td><td data-h="Σκοπός">Σύνδεση χωρίς κωδικό</td><td data-h="Νομική βάση (ΓΚΠΔ)">Εκτέλεση σύμβασης (άρθ. 6.1.β)</td></tr>
-        <tr><td data-h="Δεδομένα">Περιεχόμενο που καταχωρείτε: λίστες ψωνιών, σημειώσεις, δουλειές, έξοδα, προϋπολογισμοί, λογαριασμοί, αρχεία ή φωτογραφίες που ανεβάζετε στα Κοινά αρχεία, καθώς και προαιρετικές φωτογραφίες προφίλ, σπιτιού και προϊόντων λίστας (ιδιωτικά, ορατά μόνο στο νοικοκυριό· οι φωτογραφίες σμικρύνονται και αφαιρούνται τα μεταδεδομένα τοποθεσίας πριν ανέβουν)</td><td data-h="Σκοπός">Λειτουργία της εφαρμογής και κοινή χρήση με τα μέλη του νοικοκυριού σας</td><td data-h="Νομική βάση (ΓΚΠΔ)">Εκτέλεση σύμβασης (άρθ. 6.1.β)</td></tr>
+        <tr><td data-h="Δεδομένα">Περιεχόμενο που καταχωρείτε: λίστες ψωνιών, δουλειές και πόντοι, γεύματα, ντουλάπι και ημερομηνίες λήξης, σημειώσεις, έξοδα, προϋπολογισμοί και λογαριασμοί</td><td data-h="Σκοπός">Λειτουργία της εφαρμογής και κοινή χρήση με τα μέλη του νοικοκυριού σας</td><td data-h="Νομική βάση (ΓΚΠΔ)">Εκτέλεση σύμβασης (άρθ. 6.1.β)</td></tr>
+        <tr><td data-h="Δεδομένα">Προαιρετικές φωτογραφίες προφίλ, σπιτιού και προϊόντων της λίστας. Μικραίνουν και χάνουν τα στοιχεία τοποθεσίας πριν ανέβουν</td><td data-h="Σκοπός">Εμφάνιση στα μέλη του νοικοκυριού σας</td><td data-h="Νομική βάση (ΓΚΠΔ)">Εκτέλεση σύμβασης (άρθ. 6.1.β)</td></tr>
+        <tr><td data-h="Δεδομένα">Στοιχεία συσκευής για τις ειδοποιήσεις: τυχαίο αναγνωριστικό, τύπος συσκευής (Android ή Windows), γλώσσα και ώρα τελευταίας επικοινωνίας</td><td data-h="Σκοπός">Ειδοποιήσεις και widget όταν η εφαρμογή είναι κλειστή</td><td data-h="Νομική βάση (ΓΚΠΔ)">Εκτέλεση σύμβασης (άρθ. 6.1.β)</td></tr>
         <tr><td data-h="Δεδομένα">Λογαριασμοί παιδιών (μόνο στην έκδοση Windows): όνομα εμφάνισης και αναγνωριστικό συσκευής, χωρίς email</td><td data-h="Σκοπός">Συμμετοχή του παιδιού στο νοικοκυριό μετά από πρόσκληση γονέα</td><td data-h="Νομική βάση (ΓΚΠΔ)">Συγκατάθεση του ασκούντος τη γονική μέριμνα (άρθ. 8 ΓΚΠΔ, ν. 4624/2019 άρθ. 21)</td></tr>
+        <tr><td data-h="Δεδομένα">Τα μηνύματα που στέλνετε στο support@homyx.app</td><td data-h="Σκοπός">Απάντηση και υποστήριξη</td><td data-h="Νομική βάση (ΓΚΠΔ)">Έννομο συμφέρον (άρθ. 6.1.στ)</td></tr>
         <tr><td data-h="Δεδομένα">Τεχνικά δεδομένα (διεύθυνση IP, χρόνοι σύνδεσης) στα logs του παρόχου υποδομής</td><td data-h="Σκοπός">Ασφάλεια και αποτροπή κατάχρησης</td><td data-h="Νομική βάση (ΓΚΠΔ)">Έννομο συμφέρον (άρθ. 6.1.στ)</td></tr>
       </table>
-      <p>Η εφαρμογή δεν διαβάζει τη συλλογή φωτογραφιών σας: ανεβαίνουν μόνο όσα αρχεία επιλέξετε εσείς. <strong>Δεν</strong> συλλέγουμε τοποθεσία, επαφές, στοιχεία πληρωμής ή διαφημιστικά αναγνωριστικά. <strong>Δεν</strong> χρησιμοποιούμε διαφημίσεις ή εργαλεία analytics τρίτων. <strong>Δεν</strong> πουλάμε δεδομένα και δεν τα μοιραζόμαστε για διαφήμιση.</p>
+      <p>Η εφαρμογή δεν διαβάζει τη συλλογή φωτογραφιών σας: ανεβαίνουν μόνο όσες φωτογραφίες επιλέξετε εσείς. <strong>Δεν</strong> συλλέγουμε τοποθεσία, επαφές, στοιχεία πληρωμής ή διαφημιστικά αναγνωριστικά. <strong>Δεν</strong> χρησιμοποιούμε διαφημίσεις ή εργαλεία analytics τρίτων. <strong>Δεν</strong> πουλάμε δεδομένα και δεν τα μοιραζόμαστε για διαφήμιση.</p>
+      <p>Στη συσκευή σας η εφαρμογή αποθηκεύει τη σύνδεσή σας και τις ρυθμίσεις εμφάνισης, για να μη συνδέεστε κάθε φορά.</p>
 
       <h2>Δεδομένα από την Google</h2>
       <p>Αν συνδεθείτε με Google, λαμβάνουμε μόνο τα βασικά στοιχεία προφίλ (email, όνομα, φωτογραφία, αναγνωριστικό) για να δημιουργήσουμε ή να βρούμε τον λογαριασμό σας. Δεν ζητάμε πρόσβαση σε Gmail, Drive, επαφές ή άλλα δεδομένα Google, και δεν λαμβάνουμε τον κωδικό σας Google. Η χρήση των πληροφοριών που λαμβάνουμε από τα API της Google τηρεί την <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, συμπεριλαμβανομένων των απαιτήσεων Limited Use.</p>
 
       <h2>Ποιος βλέπει τα δεδομένα</h2>
+      <p>Τα μέλη του ίδιου νοικοκυριού, ανάλογα με τον ρόλο τους. Τα παιδιά δεν βλέπουν οικονομικά στοιχεία ούτε σημειώσεις «μόνο για ενήλικες». Εκτός από αυτά, χρησιμοποιούμε τους εξής παρόχους:</p>
       <ul>
-        <li>Τα μέλη του ίδιου νοικοκυριού, ανάλογα με τον ρόλο τους. Τα παιδιά δεν βλέπουν οικονομικά στοιχεία ούτε σημειώσεις «μόνο για ενήλικες».</li>
-        <li><strong>Supabase Inc.</strong>, εκτελών την επεξεργασία (βάση δεδομένων, αυθεντικοποίηση, αποστολή email επιβεβαίωσης), με servers στη <strong>Φρανκφούρτη, ΕΕ</strong>, βάσει Συμφωνίας Επεξεργασίας Δεδομένων και Τυποποιημένων Συμβατικών Ρητρών.</li>
-        <li><strong>Google LLC</strong>, μόνο αν επιλέξετε Σύνδεση μέσω Google, για την επαλήθευση της ταυτότητάς σας σύμφωνα με τη δική της πολιτική απορρήτου.</li>
+        <li><strong>Supabase Inc.</strong>: βάση δεδομένων, σύνδεση λογαριασμών και αποθήκευση φωτογραφιών, με servers στη <strong>Φρανκφούρτη, ΕΕ</strong>, βάσει Συμφωνίας Επεξεργασίας Δεδομένων και Τυποποιημένων Συμβατικών Ρητρών.</li>
+        <li><strong>Resend (Plus Five Five, Inc.)</strong>: στέλνει τα email επιβεβαίωσης και επαναφοράς κωδικού. Λαμβάνει τη διεύθυνση email σας και το περιεχόμενο του μηνύματος. Η επεξεργασία γίνεται στις ΗΠΑ, βάσει Συμφωνίας Επεξεργασίας Δεδομένων με Τυποποιημένες Συμβατικές Ρήτρες. Ο πάροχος δηλώνει ότι συμμετέχει στο EU-U.S. Data Privacy Framework.</li>
+        <li><strong>Google LLC</strong>: μόνο αν επιλέξετε Σύνδεση μέσω Google, για την επαλήθευση της ταυτότητάς σας, σύμφωνα με τη δική της πολιτική απορρήτου.</li>
+        <li><strong>Cloudflare, Inc.</strong> και <strong>Google</strong>: προωθούν και αποθηκεύουν τα μηνύματα που στέλνετε στο support@homyx.app.</li>
       </ul>
+      <p>Το Microsoft Store και το Google Play, από όπου κατεβάζετε την εφαρμογή, επεξεργάζονται τα δικά τους δεδομένα με τις δικές τους πολιτικές. Μας δίνουν συγκεντρωτικά στοιχεία, όπως αριθμό εγκαταστάσεων και αναφορές σφαλμάτων.</p>
+
+      <h2>Η ιστοσελίδα homyx.app</h2>
+      <p>Η ιστοσελίδα δεν χρησιμοποιεί cookies, διαφημίσεις ή εργαλεία στατιστικών. Θυμάται μόνο στον browser σας τη γλώσσα που διαλέξατε, αν κλείσατε μια ανακοίνωση, αν θέλετε κίνηση στα γραφικά και σε ποιο βήμα του οδηγού Beta βρίσκεστε. Όσα γράφετε στα δωρεάν εργαλεία (λίστα, πρόγραμμα, μενού, υπολογισμός εξόδων) μένουν στη σελίδα και δεν στέλνονται πουθενά.</p>
+      <p>Η ιστοσελίδα φιλοξενείται στο GitHub Pages. Η GitHub, Inc. καταγράφει τη διεύθυνση IP των επισκεπτών για λόγους ασφαλείας, σύμφωνα με τη <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">δική της πολιτική απορρήτου</a>.</p>
+
+      <h2>Δοκιμαστική έκδοση Android (Beta)</h2>
+      <p>Αν γίνετε δοκιμαστής, μπαίνετε σε μια ομάδα του Google Groups. Οι διαχειριστές της ομάδας βλέπουν τη διεύθυνση Gmail με την οποία μπήκατε, και τη χρησιμοποιούμε μόνο για τη δοκιμή. Μπορείτε να αποχωρήσετε από την ομάδα όποτε θέλετε.</p>
 
       <h2>Πόσο τα κρατάμε</h2>
-      <p>Όσο υπάρχει ο λογαριασμός σας. Με τη διαγραφή του, τα δεδομένα διαγράφονται άμεσα από την ενεργή βάση. Τυχόν αντίγραφα ασφαλείας του παρόχου διαγράφονται με τον κύκλο τους, εντός λίγων ημερών.</p>
+      <p>Όσο υπάρχει ο λογαριασμός σας. Με τη διαγραφή του, οι εγγραφές σας διαγράφονται από την ενεργή βάση. Τα αρχεία των φωτογραφιών αφαιρούνται σε ξεχωριστό βήμα, το αργότερο σε 30 ημέρες. Τυχόν αντίγραφα ασφαλείας του παρόχου διαγράφονται με τον κύκλο τους, εντός λίγων ημερών, και τα τεχνικά logs το αργότερο σε 90 ημέρες.</p>
 
       <h2>Διαγραφή λογαριασμού</h2>
-      <p>Μέσα στην εφαρμογή: <strong>Ρυθμίσεις → Απόρρητο και ασφάλεια → Διαγραφή λογαριασμού</strong>. Διαγράφονται ο λογαριασμός, η συμμετοχή σας σε νοικοκυριά και τα νοικοκυριά που σας ανήκουν μαζί με όλο τους το περιεχόμενο. Περιεχόμενο που προσθέσατε σε νοικοκυριά άλλων παραμένει σε εκείνα. Χωρίς πρόσβαση στην εφαρμογή: στείλτε email στο <a href="mailto:support@homyx.app">support@homyx.app</a> από τη διεύθυνση του λογαριασμού σας.</p>
+      <p>Μέσα στην εφαρμογή: <strong>Ρυθμίσεις → Απόρρητο και ασφάλεια → Διαγραφή λογαριασμού</strong>. Διαγράφονται ο λογαριασμός, η συμμετοχή σας σε νοικοκυριά και τα νοικοκυριά που σας ανήκουν μαζί με όλο τους το περιεχόμενο. Περιεχόμενο που προσθέσατε σε νοικοκυριά άλλων παραμένει σε εκείνα, χωρίς το όνομά σας.</p>
+      <p>Αν δεν έχετε πρόσβαση στην εφαρμογή, ή αν η διαγραφή εμφανίσει σφάλμα, στείλτε email στο <a href="mailto:support@homyx.app">support@homyx.app</a> από τη διεύθυνση του λογαριασμού σας. Θα την ολοκληρώσουμε εμείς, το αργότερο σε 30 ημέρες. Αναλυτικά: <a href="/delete-account.html">διαγραφή λογαριασμού</a>.</p>
 
       <h2>Παιδιά</h2>
       <p>Η έκδοση για Android απευθύνεται σε ενήλικες. Στην έκδοση για Windows, λογαριασμός για παιδί κάτω των 15 δημιουργείται <strong>μόνο</strong> με πρόσκληση «Παιδί» από ενήλικο μέλος του νοικοκυριού, που έτσι δηλώνει ότι ασκεί τη γονική μέριμνα και συναινεί. Ο λογαριασμός δεν απαιτεί email, δεν έχει πρόσβαση σε οικονομικά και δεν μπορεί να συνδεθεί με Google. Ο γονέας μπορεί να αφαιρέσει το παιδί από το νοικοκυριό οποιαδήποτε στιγμή.</p>
 
       <h2>Τα δικαιώματά σας</h2>
-      <p>Πρόσβαση, διόρθωση, διαγραφή, περιορισμός, φορητότητα, εναντίωση, ανάκληση συγκατάθεσης: <a href="mailto:support@homyx.app">support@homyx.app</a>. Έχετε δικαίωμα καταγγελίας στην Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (<a href="https://www.dpa.gr">www.dpa.gr</a>).</p>
+      <p>Πρόσβαση, διόρθωση, διαγραφή, περιορισμός, φορητότητα, εναντίωση, ανάκληση συγκατάθεσης: <a href="mailto:support@homyx.app">support@homyx.app</a>. Απαντάμε το αργότερο σε έναν μήνα. Έχετε δικαίωμα καταγγελίας στην Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (<a href="https://www.dpa.gr">www.dpa.gr</a>).</p>
 
       <h2>Ασφάλεια</h2>
       <p>Κρυπτογράφηση κατά τη μεταφορά (TLS) και σε αδράνεια. Η πρόσβαση ελέγχεται ανά νοικοκυριό και ρόλο στο επίπεδο της βάσης δεδομένων (Row Level Security).</p>
 
       <h2>Αλλαγές</h2>
-      <p>Για ουσιώδεις αλλαγές θα ενημερώνουμε μέσα από την εφαρμογή και θα ενημερώνουμε την ημερομηνία στην αρχή αυτής της σελίδας.</p>
+      <p>Για ουσιώδεις αλλαγές θα ενημερώνουμε μέσα από την εφαρμογή ή αυτή τη σελίδα, και θα αλλάζουμε την ημερομηνία στην αρχή της.</p>
 </article></div></section></main>
 <footer class="site-foot"><div class="wrap"><div class="foot-grid"><div><a class="brand" href="/"><img src="/icon.svg" alt="" width="34" height="34">Homyx</a><p>Το σπίτι σου. Μαζί.</p><a class="foot-mail" href="mailto:support@homyx.app">support@homyx.app</a></div>
 <nav aria-label="Homyx"><h2>Homyx</h2><a href="/#features">Λειτουργίες</a><a href="/#pricing">Τιμές</a><a href="/beta">Android Beta</a><a href="https://apps.microsoft.com/detail/9p6ts5g2nhdv?hl=el-GR&amp;gl=GR" target="_blank" rel="noopener">Microsoft Store<span class="sr"> (νέα καρτέλα)</span></a></nav>
+<nav class="foot-tools" aria-label="Δωρεάν εργαλεία"><h2>Δωρεάν εργαλεία</h2><a href="/lista-gia-psonia">Λίστα για ψώνια ανά διάδρομο</a><a href="/douleies-spitiou">Πρόγραμμα για δουλειές σπιτιού</a><a href="/programma-fagitou">Εβδομαδιαίο πρόγραμμα φαγητού</a><a href="/exoda-spitiou">Υπολογισμός εξόδων σπιτιού</a></nav>
 <nav aria-label="Βοήθεια"><h2>Βοήθεια</h2><a href="/support.html">Υποστήριξη</a><a href="/delete-account.html">Διαγραφή λογαριασμού</a></nav>
 <nav aria-label="Νομικά"><h2>Νομικά</h2><a href="/privacy.html">Πολιτική απορρήτου</a><a href="/terms.html">Όροι χρήσης</a></nav></div>
 <div class="foot-end"><p>© 2026 GOULYNX Software Studio</p><a href="https://goulynx.vercel.app/el" rel="noopener">goulynx.vercel.app</a></div></div></footer>
